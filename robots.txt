@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ninja4t8-droid.github.io/srd-status-guide/sitemap.xml
